@@ -2,10 +2,10 @@
 
 |场景|预期|实际|命令及证据路径|提交编号|
 |---|---|---|---|---|
-|公开测试 30 项|30/30|30/30，基础功能 50.00/50|python run_public_tests.py|待提交|
-|自拟测试 3 项|全部通过|Ran 3 tests OK|python -m unittest discover -s student_tests|待提交|
-|四策略仿真|无协议错误|四策略输出完成率、成本、公平性|python demo.py --group 1 --size 20 --seed 42|待提交|
-|四组实验|生成数据与 4 图|results/data.json 与 fig1–fig4|python results/run_experiments.py|待提交|
+|公开测试 30 项|30/30|30/30，基础功能 50.00/50|python run_public_tests.py|3b91da7|
+|自拟测试 3 项|全部通过|Ran 3 tests OK|python -m unittest discover -s student_tests|3b91da7|
+|四策略仿真|无协议错误|四策略输出完成率、成本、公平性|python demo.py --group 1 --size 20 --seed 42|3b91da7|
+|四组实验|生成数据与 4 图|results/data.json 与 fig1–fig4|python results/run_experiments.py|3b91da7|
 
 ## 先失败后通过记录
 
@@ -14,4 +14,4 @@
 
 ## 剩余问题
 
-- 报告正文待填写，PR 待提交。
+- 报告正文待填写，PR 3b91da7。
