@@ -9,7 +9,7 @@ python frontend/console.py 命令脚本.txt
 
 ## 说明
 
-终端界面通过 `channel.Channel` 启动 `worker.py` 中的真实 `Switch`，状态取自 `snapshot()`，动作来自 `step()`。
+终端界面通过 channel.Channel 启动 worker.py 中的真实 Switch，状态取自 snapshot()，动作来自 step()。
 
 | 命令 | 作用 |
 |---|---|

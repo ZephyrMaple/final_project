@@ -6,7 +6,7 @@
 python results/run_experiments.py
 ~~~
 
-输出：`results/data.json`（原始数据）与四张图。
+输出：results/data.json（原始数据）与四张图。
 
 | 文件 | 图 | 变量 |
 |---|---|---|

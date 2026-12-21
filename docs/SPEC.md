@@ -24,8 +24,8 @@
 - 单次响应 ≤ 64 KiB、≤ 4 秒；仅 Python 3.12 标准库；标准输出只输出协议消息。
 
 ## 模块接口
-- `Switch.step(event) -> list`，`Switch.snapshot() -> dict`，字段见 PROTOCOL.md。
-- 选路调用 `baselines.choose(candidates, mode, cursor, rng)`；候选先过滤离线、能力不匹配、满载。
+- Switch.step(event) -> list，Switch.snapshot() -> dict，字段见 PROTOCOL.md。
+- 选路调用 baselines.choose(candidates, mode, cursor, rng)；候选先过滤离线、能力不匹配、满载。
 - 公开场景等待队列 FCFS，跳过前驱未完成任务；无匹配立即 reject，满载 queued。
 - static 取可用节点最小 ID；least_load 取 busy/capacity 最小再按 ID；round_robin 游标从 0 起每次成功派发递增；random 种子 42；custom 自行设计。
 

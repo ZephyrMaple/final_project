@@ -9,8 +9,8 @@
 
 ## 先失败后通过记录
 
-1. 阶段 2 公开测试：用例 25 tick、26 cancel 失败；阶段 3 实现后 30/30（`python run_public_tests.py`）。
-2. 阶段 4 自拟测试：`test_recover_reschedules_waiting` 失败，register 返回 `[]` 而非 `[["start","x","A"]]`；修复后 3 项全部通过（`python -m unittest discover -s student_tests`）。
+1. 阶段 2 公开测试：用例 25 tick、26 cancel 失败；阶段 3 实现后 30/30（python run_public_tests.py）。
+2. 阶段 4 自拟测试：test_recover_reschedules_waiting 失败，register 返回 [] 而非 [["start","x","A"]]；修复后 3 项全部通过（python -m unittest discover -s student_tests）。
 
 ## 剩余问题
 

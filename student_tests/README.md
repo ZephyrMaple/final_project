@@ -16,5 +16,5 @@ python -m unittest discover -s student_tests -v
 
 ## 先失败后通过记录
 
-1. 超时、取消：阶段 2 运行 `python run_public_tests.py`，用例 25、26 失败（tick 未返回 expire、cancel 未返回 cancelled）；阶段 3 实现后 30/30。
-2. 节点恢复重调度：实现前运行测试，`test_recover_reschedules_waiting` 失败（`register` 返回 `[]`，预期 `[["start","x","A"]]`，失败 1 项）；修复 student.py 后 `Ran 3 tests ... OK`。
+1. 超时、取消：阶段 2 运行 python run_public_tests.py，用例 25、26 失败（tick 未返回 expire、cancel 未返回 cancelled）；阶段 3 实现后 30/30。
+2. 节点恢复重调度：实现前运行测试，test_recover_reschedules_waiting 失败（register 返回 []，预期 [["start","x","A"]]，失败 1 项）；修复 student.py 后 Ran 3 tests ... OK。
