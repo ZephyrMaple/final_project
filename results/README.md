@@ -4,9 +4,10 @@
 
 ~~~bash
 python results/run_experiments.py
+python results/plot_charts.py
 ~~~
 
-输出：results/data.json（原始数据）与四张图。
+输出：run_experiments.py 写 results/data.json，plot_charts.py 由该数据生成四张图。
 
 | 文件 | 图 | 变量 |
 |---|---|---|
